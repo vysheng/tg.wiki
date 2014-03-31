@@ -11,4 +11,5 @@ but sometimes may lead to assertion failed or stop of updates processing. (Curre
 * Write [[FAQ]]
 * Safe delete of encrypted chats from binlog
 * Wait until dialog list arrives before processing input. Useful in piped input mode
-* Allow passing in of (single) command(s) via -e (execute) param. P.Ex. telegram -e 'msg BOB "Hi Bob"'. MOTIVATION: Allow sending Telegram messages from a (shell) script
+* Allow passing (single) command(s) via -e (execute) param.
+  P.Ex. telegram -e 'msg BOB "Hi Bob"'. MOTIVATION: Allow sending Telegram messages from a (shell) script
