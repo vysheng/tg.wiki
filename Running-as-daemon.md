@@ -1,13 +1,12 @@
 This is how I run it as daemon. My server has debian-linux installed. 
 
 * add user telegramd. This is user telegram-daemon is run under.
-* script telegram-daemon (look in repository) in /etc/init.d/
-* folder /var/lib/telegram-daemon/ for binlogs and lua-scripts. It also is start folder for app, and default folder for telegram-daemon user
-* /usr/share/telegram-daemon/bin/ for binaries (telegram-cli) and start-stop (start-telegram-daemon in repository)
-* /etc/telegram-daemon/ for configs 
-* /var/log/telegram-daemon/ for logs
-* /var/run for pids
-* /etc/telegram-cli/ containing server.pub key
+* add script telegram-daemon (look in repository) in /etc/init.d/
+* create folder /var/lib/telegram-daemon/ for binlogs and lua-scripts. It also is start folder for app, and default folder for telegram-daemon user
+* create /usr/share/telegram-daemon/bin/ for binaries (telegram-cli) and start-stop (start-telegram-daemon in repository)
+* create /etc/telegram-daemon/ for configs 
+* create /var/log/telegram-daemon/ for logs
+* create /etc/telegram-cli/ for server.pub key
 
 contents of /etc/telegram-daemon/
 
