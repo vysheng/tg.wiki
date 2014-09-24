@@ -1,6 +1,6 @@
 This is how I run it as daemon. My server has debian-linux installed. 
 
-* set telegramd in my system. This is user telegram-daemon is run under.
+* add user telegramd. This is user telegram-daemon is run under.
 * script telegram-daemon (look in repository) in /etc/init.d/
 * folder /var/lib/telegram-daemon/ for binlogs and lua-scripts. It also is start folder for app, and default folder for telegram-daemon user
 * /usr/share/telegram-daemon/bin/ for binaries (telegram-cli) and start-stop (start-telegram-daemon in repository)
