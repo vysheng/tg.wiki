@@ -4,4 +4,6 @@ Currently here is almost nothing interesting.
 
 [[TODO]]
 
+[[Running as daemon]]
+
 [[FAQ]]
