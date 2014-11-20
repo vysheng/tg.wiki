@@ -54,4 +54,8 @@ Example of use:
 	telegram-daemon-achat:  19901  0 Sep23 00:00:02 telegram-cli -vvvv -E -R -D -C -P 2391 -u telegramd -L /var/log/telegram-daemon/telegram-daemon-achat.log -c config-achat
 	telegram-daemon-z5:  22222 15 14:22 00:00:00 telegram-cli -vvvv -E -R -D -C -P 2392 -u telegramd -L /var/log/telegram-daemon/telegram-daemon-z5.log -c config-z5
 
-By using listening tcp port I can send commands to daemon via netcat or telnet.
+By using listening tcp port I can send commands to daemon via netcat or telnet. Example using netcat
+
+    nc localhost 2391
+    dialog_list
+    msg vysheng kudos
