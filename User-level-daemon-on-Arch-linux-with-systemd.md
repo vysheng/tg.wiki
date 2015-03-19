@@ -48,3 +48,6 @@ username1@machine1:~$ systemctl --user status telegram
 
 Congratulations! You can now simply use netcat to pipe commands to telegram-cli, like in the example from vysheng `echo "msg Girlfriend 'Lets go out?' " | nc localhost 2391 -c`.  
 Enjoy!
+
+#Important note 
+I am not responsible to problems you might face with your privacy. Mind you, this solution opens a port which not exclusive to you. Everyone and anyone can send messages on your behalf, see your contacts, open your attachments, etc... be careful what you do with this guide.
