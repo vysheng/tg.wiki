@@ -19,7 +19,7 @@ Having said that, I understand that many of us want scripts to talk to telegram-
 Description=Telegram-cli systemd service for username1
 
 [Service]
-ExecStart=/home/username1/tg/bin/telegram-cli -d -vvvv -E -R -P 2391 -L /var/log/telegram-daemon/telegram-cli.log
+ExecStart=/home/username1/tg/bin/telegram-cli -d -vvvv -P 2391 -L /var/log/telegram-daemon/telegram-cli.log
 
 [Install]
 WantedBy=default.target
