@@ -43,7 +43,7 @@ username1@machine1:~$ systemctl --user status telegram
    Active: active (running) since Thu 2015-03-19 11:25:25 EDT; 4s ago
  Main PID: 25694 (telegram-cli)
    CGroup: /user.slice/user-1000.slice/user@1000.service/telegram.service
-           `-25694 /home/username1/tg/bin/telegram-cli -d -vvvv -E -R -P 2391 -L /var/log/telegram-daemon/telegram-cli.log
+           `-25694 /home/username1/tg/bin/telegram-cli -d -vvvv -P 2391 -L /var/log/telegram-daemon/telegram-cli.log
 ```
 
 Congratulations! You can now simply use netcat to pipe commands to telegram-cli, like in the example from vysheng `echo "msg Girlfriend 'Lets go out?' " | nc localhost 2391 -c`.  
