@@ -1,4 +1,3 @@
-# Telegram CLI Arguments
 The Telegram CLI-client offers various arguments to be passed at execution. This is basically a list that can be retrieved by executing `telegram-cli -h`.
 
 ## Available arguments
