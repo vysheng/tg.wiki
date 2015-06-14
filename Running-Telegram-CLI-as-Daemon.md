@@ -44,7 +44,7 @@ This directory is place for binaries (`telegram-cli`) and start/stop (`start-tel
 ```bash
 sudo mkdir /usr/share/telegram-daemon
 sudo mkdir /usr/share/telegram-daemon/bin
-sudo cp telegram-cli /usr/share/telegram-daemon/bin/
+sudo cp bin/telegram-cli /usr/share/telegram-daemon/bin/
 sudo cp start-telegram-daemon /usr/share/telegram-daemon/bin
 ```
 
