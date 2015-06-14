@@ -88,7 +88,7 @@ This is place for server's public key.
 
 ```bash
 sudo mkdir /etc/telegram-cli
-sudo cp tg-server.pub /etc/telegram-cli/server.pub
+sudo cp server.pub /etc/telegram-cli/server.pub
 ```
 
 ## Usage
