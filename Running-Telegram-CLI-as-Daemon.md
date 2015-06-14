@@ -1,5 +1,7 @@
 This is how Telegram run as daemon on debian-based. We will run it using `sudo`.
 
+All commands are executed from telegram-cli's repository directory.
+
 ## Add User `telegramd`
 This `telegramd` user will run the telegram-daemon
 
@@ -7,10 +9,10 @@ This `telegramd` user will run the telegram-daemon
 sudo adduser telegramd
 ```
 
-## Add Script `telegram-daemon`
+## Add Script `telegram-daemon` to `/etc/init.d`
 
 ```bash
-sudo touch /etc/init.d/telegram-daemon
+sudo cp telegram-daemon /etc/init.d/
 ```
 
 ## Create Base Directory for telegram-daemon
