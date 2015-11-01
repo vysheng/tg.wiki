@@ -4,6 +4,6 @@ Currently here is almost nothing interesting.
 
 [[TODO]]
 
-[[Running as daemon]]
+[[Running Telegram CLI as Daemon]]
 
 [[FAQ]]
