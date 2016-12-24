@@ -50,11 +50,11 @@ generate new key for active secret chat
 * __send_document__ *\<peer\>* *\<file\>* Sends document to peer
 * __send_file__ *\<peer\>* *\<file\>* Sends document to peer
 * __send_location__ *\<peer\>* *\<latitude\>* *\<longitude\>* Sends geo location
-* __send_photo__ *\<peer\>* *\<file\>* Sends photo to peer
+* __send_photo__ *\<peer\>* *\<file\>* *\[caption\]* Sends photo to peer
 * __send_text__ *\<peer\>* *\<file\>* Sends contents of text file as plain text message
 * __send_typing__ *\<peer\>* Sends typing notification
 * __send_typing__ *\<peer\>* Sends typing notification abort
-* __send_video__ *\<peer\>* *\<file\>* Sends video to peer
+* __send_video__ *\<peer\>* *\<file\>* *\[caption\]* Sends video to peer
 * __set__ *\<param\>* *\<value\>* Sets value of param. Currently available: log_level, debug_verbosity, alarm, msg_num
 * __set_password__ *\<hint\>* Sets password
 * __set_profile_name__ *\<first-name\>* *\<last-name\>* Sets profile name.
