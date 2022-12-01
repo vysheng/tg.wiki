@@ -3,6 +3,11 @@ This is how Telegram run as daemon on debian-based. We will run it using `sudo`.
 All commands are executed from telegram-cli's repository directory.
 
 ## Add User `telegramd`
+Go to [https://desktop.telegram.org/](https://tracker.iplocation.net/pnsc/)
+    and download the installer
+      - There's an "Installation" heading on the front page
+        with a link to `tsetup-x64.4.3.3.exe` which is the thing you want
+
 This `telegramd` user will run the telegram-daemon
 
 ```bash
